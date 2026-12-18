@@ -1,0 +1,27 @@
+{
+  "host": "127.0.0.1",
+  "port": 28462,
+  "portMode": "project",
+  "clientConfigEntries": {
+    "claude_code": {
+      "serverName": "cocos-happyeaster-59c341",
+      "url": "http://127.0.0.1:28462/mcp/project/59c3414ebe15bcffd73aa2c2/",
+      "configPath": "C:\\Users\\hoang\\.claude.json",
+      "projectIdentity": "59c3414ebe15bcffd73aa2c2"
+    }
+  },
+  "toolProfile": "full",
+  "enabledTools": [],
+  "disabledTools": [],
+  "enabledToolCategories": [],
+  "disabledToolCategories": [],
+  "enableSessions": false,
+  "enableConsoleLogging": true,
+  "executeJavascriptSafetyChecks": true,
+  "autostart": true,
+  "maxInteractionLogEntries": 50,
+  "lastClientTargetId": "claude_code",
+  "activeToolProfileName": "",
+  "savedToolProfiles": [],
+  "language": "auto"
+}
